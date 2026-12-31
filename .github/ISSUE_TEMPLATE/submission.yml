@@ -18,7 +18,7 @@ body:
     id: version
     attributes:
       label: Dataset version
-      placeholder: v0.56
+      placeholder: v0.57
     validations:
       required: true
   - type: textarea

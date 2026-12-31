@@ -86,7 +86,7 @@ So that results are comparable across entries, use these conventions.
 
 - **Units:** millimetres, kilograms, and g for load factors, as named in the JSON keys. Every `obstacles.step` is in millimetres, in the same coordinate frame as the JSON.
 - **Fixed interface:** the cylindrical faces of every `fixed_fasteners` hole are fixed in all degrees of freedom. The same boundary condition applies to the static and the modal analysis.
-- **Fastener holes:** model every hole as a plain cylinder along the fastener axis: a normal-fit clearance hole, or the nominal fastener diameter for a threaded hole. Do not model threads.
+- **Fastener holes:** model every hole as a plain cylinder along the fastener axis: a close-fit or normal-fit clearance hole, or the tap-drill diameter for a threaded hole (preferred; anything up to the nominal fastener diameter is accepted). Do not model threads.
 - **Supported loads:** each loading interface is a point mass `load_mass (kg)` at `load_location (mm)`, connected to the hole faces of its `load_fasteners` by a load-distributing connection that adds no stiffness: an **RBE3** in Nastran or OptiStruct, a distributing coupling in Abaqus or CalculiX, or a deformable remote point in Ansys. **Do not use a rigid connection** (RBE2, kinematic coupling, rigid remote point), which ties the fasteners together and artificially stiffens the bracket. The same connection applies to the static and the modal analysis.
 - **Load cases:** three separate static load cases, one per axis. Case x applies each component mass × the x load factor along x, and likewise for y and z. M1 must pass in all three. A load case whose factor is 0 is skipped. The load factors also act on the bracket's own mass. Use g = 9.80665 m/s².
 - **Modal analysis:** the same fixed hole faces and load connections, with the point masses included.
@@ -166,7 +166,7 @@ The form asks for:
 
 | Field | Required |
 | :--- | :---: |
-| Case ID and dataset version (for example `A10`, `v0.56`) | ✅ |
+| Case ID and dataset version (for example `A10`, `v0.57`) | ✅ |
 | Geometry file (STEP) | ✅ |
 | Mass (kg) | ✅ |
 | First natural frequency (Hz) | ✅ |

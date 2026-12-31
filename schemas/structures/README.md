@@ -1,6 +1,6 @@
 # Text-to-Structure Schema
 
-JSON Schema and documentation for the Text-to-Structure problem format (v0.56).
+JSON Schema and documentation for the Text-to-Structure problem format (v0.57).
 
 ## Files
 

@@ -2,12 +2,15 @@
 
 One version number covers the whole repository: the schemas and the Text-to-Structure Design Challenge dataset. Each version is a release tag.
 
-## Unreleased
+## v0.57 (2026-12-31)
 
 Challenge:
 
 - M6 now allows a different alloy when the manufacturing method needs one: same base metal, with published typical yield strength and modulus of at least 90% of the case values. The analysis still uses the case values.
 - Submissions are accepted through the issue form only, not by pull request.
+- Fastener holes: tap-drill diameter is now preferred for threaded holes, and anything up to the nominal diameter is accepted. Close-fit clearance holes are also accepted.
+- First verified entries on the leaderboard: A15, A36, A65, A66 and A67.
+- No change to the case geometry, loads, limits or material values. Results from v0.56 remain comparable.
 
 ## v0.56 (2026-12-30)
 

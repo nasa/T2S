@@ -1,6 +1,6 @@
 # Text-to-Structure Problem Format
 
-**Version:** v0.56
+**Version:** v0.57
 
 **Authors:** Ryan McClelland, NASA Goddard Space Flight Center; Matthew Vaerewyck, MRI Technologies; Michael Biskach, MRI Technologies; Nathan Wagenhoffer, Element 84
 
@@ -12,7 +12,7 @@ This JSON format defines a structural design problem for a bracket: the fastener
 
 ```json
 {
-  "schema_version": "0.56",
+  "schema_version": "0.57",
   "bracket_id": "EXAMPLE",
   "project_name": "",
   "project_desc": "",

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/nasa/T2S/v0.56/schemas/structures/schema.json",
+  "$id": "https://raw.githubusercontent.com/nasa/T2S/v0.57/schemas/structures/schema.json",
   "title": "Text-to-Structure design problem",
-  "description": "Version v0.56. Defines a structural design problem for a bracket: the fasteners that fix it, the components it carries, the keep-out volumes it must avoid, the material, the load factors, the design constraints and the optimization objective. See structure.md for the field-by-field specification.",
+  "description": "Version v0.57. Defines a structural design problem for a bracket: the fasteners that fix it, the components it carries, the keep-out volumes it must avoid, the material, the load factors, the design constraints and the optimization objective. See structure.md for the field-by-field specification.",
   "type": "object",
   "required": [
     "bracket_id",
@@ -15,7 +15,7 @@
       "title": "Schema Version",
       "type": "string",
       "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$",
-      "description": "Version of this format that the file follows, for example \"0.56\". Optional but recommended, so that a reader knows which rules apply."
+      "description": "Version of this format that the file follows, for example \"0.57\". Optional but recommended, so that a reader knows which rules apply."
     },
     "bracket_id": {
       "title": "Bracket Id",
