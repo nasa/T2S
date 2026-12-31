@@ -1,6 +1,6 @@
 # Submissions
 
-Verified submissions go here as `submissions/<case>/<team>/`, with the design files and a `results.json` like this:
+Submit through the issue form, not by pull request. After verification, the maintainers add each entry here as `submissions/<case>/<team>/`, with the design files and a `results.json` like this:
 
 ```json
 {

@@ -49,7 +49,7 @@ Miss any one of these and the design does not pass.
 | M3 | **Mass:** mass ≤ `design_constraints.max_mass (kg)`, if the case has one. |
 | M4 | **Keep-outs:** no material inside the obstacles in `obstacles.step`, or in the space directly behind a mounting slab (see [Obstacles](#obstacles)). |
 | M5 | **Interfaces:** connects every fixed fastener and every loading-interface fastener in the JSON. |
-| M6 | **Material:** uses the material given in the JSON. |
+| M6 | **Material:** analyze with the material values given in the JSON. If your manufacturing method needs a different alloy, name one of the same base metal with published typical yield strength and modulus of at least 90% of those values. For example, A6061-RAM2 for printed 6061-T6. |
 | M7 | **Manufacturable:** can be built by the method you name (for example 3-axis milling, 5-axis milling, additive manufacturing, casting). |
 | M8 | **Installable:** every fastener can be installed. A threaded hole has at least 1.5 D of full thread, where D is the nominal fastener diameter, measured from where the fastener enters the bracket material. A clearance hole has a flat seat for the fastener head or washer, and a straight path for the fastener and its tool that the bracket itself does not block. Any assembly order is allowed. |
 
@@ -122,7 +122,7 @@ Each `problem.json` follows the [Text-to-Structure problem format](../../schemas
 | `bracket_id` | Case ID, matching the folder name. |
 | `project_name`, `project_desc` | Intentionally blank. |
 | `geometry.obstacles` | Names `obstacles.step` in every case. |
-| `material` | A custom material with typical property values. M6 requires this material. |
+| `material` | A custom material with typical property values. Use these values in every analysis; see M6 for methods that need a different alloy. |
 | `design_constraints` | The must-have limits for M1 to M3. `manufacturing_method` is `any` in every case: use any method you can name and justify (M7). |
 | `optimization_criteria` | The Goal. |
 | `additional_notes` | Background, not requirements. "Originally designed for CNC machining" records the design intent of the source part; it does not mean the part was built, and it is not a constraint. |
@@ -180,7 +180,7 @@ The form asks for:
 | Prompt, number of attempts, amount of human editing, time or cost | SI entries |
 | Extra-credit claims, with evidence | optional |
 
-Experienced users can open a pull request instead, adding `challenges/text-to-structure/submissions/<case>/<team>/` with your files and a `results.json` in the format shown in [`submissions/README.md`](submissions/README.md).
+Submissions by pull request are not accepted. We add the files to `challenges/text-to-structure/submissions/<case>/<team>/` after verification.
 
 Questions: open a new issue using the **Question** form.
 
