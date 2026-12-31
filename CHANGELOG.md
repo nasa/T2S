@@ -6,7 +6,7 @@ One version number covers the whole repository: the schemas and the Text-to-Stru
 
 Challenge:
 
-- M6 now allows a different alloy when the manufacturing method needs one: same base metal, with published typical yield strength and modulus of at least 90% of the case values. The analysis still uses the case values.
+- M6 now allows a different alloy when the manufacturing method needs one: same base metal, with published typical yield strength and modulus of at least 90% of the case values. The analysis and the leaderboard still use the case values, and the design must also meet M1 and M2 with the chosen alloy's published values where those are lower.
 - Submissions are accepted through the issue form only, not by pull request.
 - Fastener holes: tap-drill diameter is now preferred for threaded holes, and anything up to the nominal diameter is accepted. Close-fit clearance holes are also accepted.
 - First verified entries on the leaderboard: A15, A36, A65, A66 and A67.

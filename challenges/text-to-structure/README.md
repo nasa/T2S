@@ -49,7 +49,7 @@ Miss any one of these and the design does not pass.
 | M3 | **Mass:** mass ≤ `design_constraints.max_mass (kg)`, if the case has one. |
 | M4 | **Keep-outs:** no material inside the obstacles in `obstacles.step`, or in the space directly behind a mounting slab (see [Obstacles](#obstacles)). |
 | M5 | **Interfaces:** connects every fixed fastener and every loading-interface fastener in the JSON. |
-| M6 | **Material:** analyze with the material values given in the JSON. If your manufacturing method needs a different alloy, name one of the same base metal with published typical yield strength and modulus of at least 90% of those values. For example, A6061-RAM2 for printed 6061-T6. |
+| M6 | **Material:** analyze with the material values given in the JSON. If your manufacturing method needs a different alloy, name one of the same base metal with published typical yield strength and modulus of at least 90% of those values. For example, A6061-RAM2 for printed 6061-T6. The design must also meet M1 and M2 with that alloy's published typical values, if they are lower than the case values. |
 | M7 | **Manufacturable:** can be built by the method you name (for example 3-axis milling, 5-axis milling, additive manufacturing, casting). |
 | M8 | **Installable:** every fastener can be installed. A threaded hole has at least 1.5 D of full thread, where D is the nominal fastener diameter, measured from where the fastener enters the bracket material. A clearance hole has a flat seat for the fastener head or washer, and a straight path for the fastener and its tool that the bracket itself does not block. Any assembly order is allowed. |
 

@@ -9,7 +9,7 @@ A65, BREPcode: RandoTechNerd, [pull request #4](https://github.com/nasa/T2S/pull
 | M3 Mass | PASS | 0.0312 kg (no limit) |
 | M4 Keep-outs | PASS | no material in any keep-out or behind a slab |
 | M5 Interfaces | PASS | all 4 holes found |
-| M6 Material | PASS | Analysed with the case values for Aluminum 6061-T6. A printable 6061 such as A6061-RAM2 (T6) is accepted |
+| M6 Material | PASS | Analysed with the case values for Aluminum 6061-T6. A printable 6061 such as A6061-RAM2 (T6) is accepted. The design also passes with the lowest published A6061-RAM2 yield we found, 260 MPa (limit 173 MPa); its published modulus, 76 GPa, is higher than the case value |
 | M7 Manufacturable | PASS | Judged by the maintainer |
 | M8 Installable | PASS | Judged by the maintainer. The bracket goes on the component first |
 
