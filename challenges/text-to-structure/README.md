@@ -210,6 +210,9 @@ Frequency and stress are our verified numbers under the current analysis rules.
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | :--- | :--- |
 | A15 | `maximize_stiffness` | 1 | [NASA: Sam Kweskin](submissions/A15/NASA-Sam-Kweskin/verification.md) | 0.1991 | 184.5 | 21.3 | Human in the loop | v0.54 |
 | A36 | `maximize_stiffness` | 1 | [NASA: Sam Kweskin](submissions/A36/NASA-Sam-Kweskin/verification.md) | 0.1398 | 346.5 | 143.0 | Human in the loop | v0.54 |
+| A65 | `minimize_mass` | 1 | [BREPcode: RandoTechNerd](submissions/A65/BREPcode/verification.md) | 0.0312 | 105.7 | 13.1 | Human in the loop | v0.56 |
+| A66 | `minimize_mass` | 1 | [BREPcode: RandoTechNerd](submissions/A66/BREPcode/verification.md) | 0.0215 | 109.2 | 18.4 | Human in the loop | v0.56 |
+| A67 | `minimize_mass` | 1 | [BREPcode: RandoTechNerd](submissions/A67/BREPcode/verification.md) | 0.0491 | 105.6 | 13.4 | Human in the loop | v0.56 |
 
 ---
 
